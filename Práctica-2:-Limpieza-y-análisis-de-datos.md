@@ -1,6 +1,6 @@
 **Welcome to the red-wine-quality wiki!**
 
-Este proyecto ha sido realizado por Elisabeth Anna López Simpson y por Jesús antonio Blay Tamarit coom solución a la práctica 2 de Tipología y cíclo de vida de los datos - Aula 1
+Este proyecto ha sido realizado por **Elisabeth Anna López Simpson** y por **Jesús antonio Blay Tamarit** como solución a la práctica 2 de Tipología y cíclo de vida de los datos - Aula 1
 
 # ¿Qué contiene el proyecto?
 Nuestro proyecto contiene varios ficheros:
